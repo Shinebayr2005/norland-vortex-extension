@@ -1,0 +1,7 @@
+{
+  "name": "Norland Vortex Extension",
+  "author": "Norland Population Mod",
+  "version": "0.2.0",
+  "description": "Adds support for Norland to the Vortex mod manager",
+  "gameId": 10369
+}
