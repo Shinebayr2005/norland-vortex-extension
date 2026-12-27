@@ -22,7 +22,7 @@ Vortex 2.0.2 on Windows 11. Version 0.2.0 loads and finds the game. Installing a
 
 ## Credits
 
-The code and picture were made with Claude (Anthropic). Not made or supported by the developers of Norland or by Nexus Mods.
+Not made or supported by the developers of Norland or by Nexus Mods.
 
 ## License
 
